@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SchemaCode | Arduino Şemaları ve Kodları</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+        body { background-color: #0d1117; color: #c9d1d9; line-height: 1.6; }
+        header { background-color: #161b22; padding: 20px; text-align: center; border-bottom: 2px solid #238636; }
+        header h1 { color: #2ea44f; font-size: 2.5rem; letter-spacing: 1px; }
+        header p { color: #8b949e; font-size: 1rem; margin-top: 5px; }
+        .container { max-width: 1000px; margin: 40px auto; padding: 0 20px; }
+        .intro { text-align: center; margin-bottom: 5px; background: #161b22; padding: 30px; border-radius: 10px; border: 1px solid #30363d; }
+        .intro h2 { color: #ffffff; margin-bottom: 10px; }
+        .project-card { background: #161b22; border: 1px solid #30363d; border-radius: 10px; padding: 25px; margin-top: 30px; display: flex; flex-direction: column; gap: 20px; }
+        .project-header { display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #30363d; padding-bottom: 15px; }
+        .project-title { color: #58a6ff; font-size: 1.5rem; }
+        .badge { background: #238636; color: white; padding: 5px 10px; border-radius: 20px; font-size: 0.8rem; font-weight: bold; }
+        .project-body h4 { color: #ffffff; margin: 15px 0 5px 0; }
+        .connections { background: #0d1117; padding: 15px; border-radius: 6px; border-left: 4px solid #2ea44f; font-family: monospace; }
+        .connections ul { list-style-type: none; }
+        .connections li { margin-bottom: 5px; }
+        .btn-buy { display: inline-block; background-color: #238636; color: white; text-align: center; padding: 12px 24px; font-weight: bold; border-radius: 6px; text-decoration: none; margin-top: 15px; transition: background 0.2s; text-transform: uppercase; letter-spacing: 0.5px; }
+        .btn-buy:hover { background-color: #2ea44f; }
+        footer { text-align: center; padding: 40px; color: #8b949e; font-size: 0.9rem; border-top: 1px solid #30363d; margin-top: 60px; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>SchemaCode</h1>
+        <p>Arduino Bağlantı Şemaları & Hediye Donanım Kodları</p>
+    </header>
+
+    <div class="container">
+        <div class="intro">
+            <h2>Projelerini Hızlandır!</h2>
+            <p>Donanım kurarken saatlerce uğraşmaya son. Nokta atışı bağlantı şemalarımızı satın alın, projeyi çalıştıracak <strong>tüm Arduino kodlarına anında ÜCRETSİZ</strong> sahip olun.</p>
+        </div>
+
+        <!-- 1. PROJE KARTI -->
+        <div class="project-card">
+            <div class="project-header">
+                <div class="project-title">ULN2003 & 28BYJ-48 Step Motor Kontrolü</div>
+                <div class="badge">ŞEMA ALANA KOD BELEŞ!</div>
+            </div>
+            <div class="project-body">
+                <p>Bu proje paketinde, en popüler step motor olan 28BYJ-48 ve ULN2003 sürücü kartının Arduino ile hatasız ve tam performans çalışmasını sağlayan kurulum yer almaktadır.</p>
+                
+                <h4>Paket İçeriği:</h4>
+                <p>✔️ Yüksek Çözünürlüklü Detaylı Bağlantı Kılavuzu (PDF)</p>
+                <p>🎁 <strong>HEDİYE:</strong> İleri/Geri ve Hız Ayarlı Tam Çalışan Arduino Kodu (.ino)</p>
+                
+                <!-- BURADAKİ href="#/shopier-linki" KISMINA İLERİDE SHOPIER LİNKİNİ KOYACAKSIN -->
+                <a href="#/shopier-linki" class="btn-buy">Şemayı Satın Al (Kod Hediye!)</a>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 SchemaCode. Tüm Hakları Saklıdır.</p>
+    </footer>
+
+</body>
+</html>
